@@ -80,7 +80,7 @@ export default function Readme() {
                                 <p className={styles.projectDescription}>Automatically detect viral twitch moments, create clips 🎬, manage your content library with AI-powered tools and Automatically posts on Instagram and Youtube by Converting into Shorts Format  🚀</p>
                             </div>
                             <div className={styles.rightWrapper}>
-                                <Link href="/readme/clipper-file-server" className={styles.viewBtn}>View Readme</Link>
+                                <span className={styles.viewBtn} aria-disabled="true">Private for now</span>
                             </div>
                         </div>
                         <div className={styles.projectItem}>

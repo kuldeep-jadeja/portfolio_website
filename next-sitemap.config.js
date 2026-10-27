@@ -23,6 +23,24 @@ const aiCrawlers = [
     'CCBot',
 ];
 
+// Readme pages render README.md from GitHub, so its last commit date is the
+// page's real lastmod. Returns undefined (field omitted) if the API call fails,
+// e.g. when unauthenticated builds hit GitHub's rate limit.
+async function readmeLastModified(repo) {
+    try {
+        const headers = process.env.GITHUB_TOKEN ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {};
+        const res = await fetch(
+            `https://api.github.com/repos/kuldeep-jadeja/${repo}/commits?path=README.md&per_page=1`,
+            { headers }
+        );
+        if (!res.ok) return undefined;
+        const [latest] = await res.json();
+        return latest?.commit?.committer?.date;
+    } catch {
+        return undefined;
+    }
+}
+
 // Same resolution as SITE_URL in lib/seo.js
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://kuldeep-jadeja.vercel.app').replace(/\/$/, '');
 
@@ -35,7 +53,8 @@ module.exports = {
         loc: path,
         changefreq: path === '/' ? 'weekly' : 'monthly',
         priority: path === '/' ? 1.0 : path.split('/').length > 2 ? 0.6 : 0.8,
-        lastmod: new Date().toISOString(),
+        // No lastmod by default: a build timestamp marks every page as changed on
+        // every deploy, which teaches Google to ignore the field.
     }),
     robotsTxtOptions: {
         policies: [
@@ -48,7 +67,10 @@ module.exports = {
         const result = [
             config.transform(config, '/readme'),
             config.transform(config, '/medium'),
-            ...repos.map((repo) => config.transform(config, `/readme/${repo}`)),
+            ...repos.map(async (repo) => ({
+                ...(await config.transform(config, `/readme/${repo}`)),
+                lastmod: await readmeLastModified(repo),
+            })),
         ];
         return Promise.all(result);
     },
