@@ -1,4 +1,4 @@
-import { FileBadge, Github, Home, LibraryBig, MessageCircleHeart, NotebookTabs } from "lucide-react";
+import { Github, Home, LibraryBig, MessageCircleHeart, NotebookTabs } from "lucide-react";
 import styles from "./Dock.module.scss";
 import { cloneElement, useEffect, useLayoutEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -7,7 +7,6 @@ import { useRouter } from "next/router";
 const defaultItems = [
     { id: 'home', icon: <Home />, label: 'Home', href: "/" },
     { id: 'github', icon: <Github />, label: 'Github', href: "https://github.com/kuldeep-jadeja/", target: "_blank" },
-    { id: 'resume', icon: <FileBadge />, label: 'Resume', href: "https://files.kuldeepjadeja.dev/files/Resume/kuldeepsinh_Resume.pdf", target: "_blank" },
     { id: 'readme', icon: <LibraryBig />, label: 'Readme', href: "/readme" },
     { id: 'medium', icon: <NotebookTabs />, label: 'Medium', href: "/medium" },
     {id:'contact', icon: <MessageCircleHeart />, label: 'Contact', href: "/contact" }

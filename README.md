@@ -510,7 +510,7 @@ pm2 start npm --name "portfolio" -- start
 
 - [React Documentation](https://react.dev/)
 - [Sass Documentation](https://sass-lang.com/documentation)
-- [Lenis Smooth Scroll](https://github.com/studio-freight/lenis)
+- [Lenis Smooth Scroll](https://github.com/darkroomengineering/lenis)
 - [Lucide Icons](https://lucide.dev/)
 
 ---
@@ -552,10 +552,10 @@ You're free to use this portfolio as a template for your own! Just make sure to:
 
 Full-Stack Software Engineer | MERN Stack Developer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kuldeepsinh-jadeja/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kuldeepsinh-jadeja-)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kuldeep-jadeja/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kuldeepjadeja.dev)
+[![Contact](https://img.shields.io/badge/Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://kuldeep-jadeja.vercel.app/contact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kuldeep-jadeja.vercel.app/)
 
 **💼 Open to opportunities and collaborations!**
 
@@ -572,12 +572,12 @@ This portfolio showcases several key projects:
 1. **Award Winning Slider** 🎠
     - Modern image carousel with GSAP animations
     - Technologies: HTML5, CSS3, JavaScript, jQuery, Slick Carousel
-    - [Live Demo](https://award-winning-slider.kuldeepjadeja.dev/) | [GitHub](https://github.com/kuldeep-jadeja/AwardWinningSlider)
+    - [Live Demo](https://kuldeep-jadeja.vercel.app/demos/award-winning-slider/index.html) | [GitHub](https://github.com/kuldeep-jadeja/AwardWinningSlider)
 
 2. **Ultimate Self-Hosted File Server** 💪🏻
     - Node.js file server with Express and Flmngr
     - Technologies: Node.js, Express.js, Flmngr, Multer
-    - [Live Demo](https://files.kuldeepjadeja.dev/file-server) | [GitHub](https://github.com/kuldeep-jadeja/clipper-file-server)
+    - [GitHub](https://github.com/kuldeep-jadeja/clipper-file-server)
 
 3. **Automated Twitch Clipper** ⚡
     - AI-powered clip detection and social media automation
