@@ -7,7 +7,7 @@
 [![Next.js](https://img.shields.io/badge/Next.js-16.0.3-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.2.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
 [![Sass](https://img.shields.io/badge/Sass-1.94.1-CC6699?style=for-the-badge&logo=sass&logoColor=white)](https://sass-lang.com/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 _A modern, responsive portfolio with integrated blog and project showcase_
 
@@ -533,7 +533,7 @@ Feel free to check the [issues page](https://github.com/kuldeep-jadeja/portfolio
 
 ## 📝 License
 
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License**.
 
 You're free to use this portfolio as a template for your own! Just make sure to:
 
