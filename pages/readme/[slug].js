@@ -115,6 +115,13 @@ export async function getStaticPaths() {
 export async function getStaticProps({ params }) {
     const { slug } = params;
 
+    // Old links use other casing (Image-background-remover). This can't live in
+    // next.config redirects: those ignore case, so the rule would match its own target.
+    const repo = REPOS.find((name) => name.toLowerCase() === slug.toLowerCase());
+    if (repo && repo !== slug) {
+        return { redirect: { destination: `/readme/${repo}`, permanent: true } };
+    }
+
     const url = `https://raw.githubusercontent.com/kuldeep-jadeja/${slug}/main/README.md`;
 
     const response = await fetch(url);
